@@ -1,5 +1,5 @@
-Privacy Policy for Draw! 3D
-Last Updated: August 14, 2026
+Draw! 3D and Draw! 3D Lite, both published by Catsea Games.
+Last Updated: December 1, 2026
 
 This Privacy Policy describes how Catsea Games ("we," "our," or "us") handles information in connection with the mobile application Draw! 3D (the "Application").
 
